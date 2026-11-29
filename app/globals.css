@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Colours taken from the logo: brushed silver on near-black, with its blue ring as accent. */
+@theme {
+  --color-ink: #0b0f16;
+  --color-panel: #121925;
+  --color-line: #232d3d;
+  --color-silver: #e6eaf0;
+  --color-muted: #9aa5b5;
+  --color-accent: #4fb3e8;
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-silver);
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Long-form text: the Privacy Policy and Terms. */
+.prose {
+  max-width: 68ch;
+  line-height: 1.7;
+  color: var(--color-silver);
+}
+.prose h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+.prose h2 {
+  margin-top: 2.5rem;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+.prose p,
+.prose ul {
+  margin-top: 1rem;
+}
+.prose ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.prose li + li {
+  margin-top: 0.4rem;
+}
+.prose a {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+.prose strong {
+  font-weight: 650;
+}
+.prose .meta {
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.925rem;
+}
