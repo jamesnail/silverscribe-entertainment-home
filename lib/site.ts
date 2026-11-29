@@ -3,7 +3,7 @@ export const SITE = {
   name: "Silver Scribe Entertainment",
   url: "https://silverscribe.dev",
   /** Where questions and data requests go. Shown on the legal pages. */
-  contactEmail: "contact@silverscribe.dev",
+  contactEmail: "superskarmory5689595@gmail.com",
   /** The date the current Privacy Policy and Terms took effect. */
   legalEffective: "29 November 2026",
 } as const;
